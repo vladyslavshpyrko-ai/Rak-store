@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAK STORE</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">🦞 RAK <span>STORE</span></a>
+  <nav><a href="#catalog">Каталог</a><a href="#about">О магазине</a><a href="#cart">Корзина <b id="count">0</b></a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-shade"></div>
+  <div class="hero-copy"><p class="tag">МАГАЗИН ДЛЯ НАСТОЯЩИХ РАКОВ</p><h1>RAK <span>STORE</span></h1>
+  <p>Выбирай. Добавляй в корзину. Оформляй заказ.</p><a class="cta" href="#catalog">Смотреть товары</a></div>
+  <div class="crab" aria-hidden="true">🦞</div>
+</section>
+<section id="catalog" class="section"><h2>Наш каталог</h2><div class="products">
+<article class="product"><div class="emoji">🧪</div><h3>Пробирки</h3><p>Количество: 5 кг</p><strong>250 млн грн / кг</strong><button onclick="add('Пробирки','5 кг','250 млн грн/кг')">В корзину</button></article>
+<article class="product"><div class="emoji">👖</div><h3>Штаны</h3><p>Количество: 4 кг</p><strong>20 ворот / кг</strong><button onclick="add('Штаны','4 кг','20 ворот/кг')">В корзину</button></article>
+<article class="product"><div class="emoji">🪵</div><h3>Ламинат</h3><p>Количество: 7 л</p><strong>3 кг кофт / л</strong><button onclick="add('Ламинат','7 л','3 кг кофт/л')">В корзину</button></article>
+</div></section>
+<section id="cart" class="section cart"><h2>Корзина</h2><div id="items">Корзина пока пустая.</div><button class="clear" onclick="clearCart()">Очистить корзину</button><p class="hint">Это демонстрационная корзина: заказ пока никуда не отправляется.</p></section>
+<section id="about" class="section about"><h2>RAK STORE</h2><p>Публичный магазин: ссылку можно отправить друзьям, и они смогут открыть сайт без аккаунта Google.</p></section>
+</main>
+<footer>© 2026 RAK STORE · Демоверсия магазина</footer>
+<script src="script.js"></script>
+</body></html>
